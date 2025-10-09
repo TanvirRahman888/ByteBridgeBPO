@@ -14,8 +14,8 @@ import {
 
 const Navbar = () => {
     return (
-        <header className='py-4 shadow-xl'>
-            <nav className='flex justify-around items-center gap-4 px-4'>
+        <header className='py-4 shadow-xl bg-transparent w-full fixed top-0 left-0 opacity-80'>
+            <nav className='flex justify-around items-center gap-4 px-4 max-w-7xl mx-auto'>
                 <div className=''>
                     <Link href="/">ByteBridge BPO</Link>
                 </div>
@@ -25,7 +25,7 @@ const Navbar = () => {
                             <NavigationMenu >
                                 <NavigationMenuList >
                                     <NavigationMenuItem>
-                                        <NavigationMenuLink href='/' className='bg-amber-500 rounded-md text-[16px] font-semibold hover:bg-amber-400'>Home</NavigationMenuLink>
+                                        <NavigationMenuLink href='/' className='bg-amber-500 rounded-md hover:bg-amber-400'>Home</NavigationMenuLink>
                                     </NavigationMenuItem>
                                 </NavigationMenuList>
                             </NavigationMenu>
@@ -33,24 +33,25 @@ const Navbar = () => {
                         <li>
                             <NavigationMenu>
                                 <NavigationMenuList>
-                                    <NavigationMenuItem>
-                                        <NavigationMenuTrigger className='bg-amber-500 rounded-md text-[16px] font-semibold'>Services</NavigationMenuTrigger>
+                                    <NavigationMenuItem className='bg-amber-500 hover:bg-amber-400 rounded-md '>
+                                        <NavigationMenuTrigger className='bg-amber-500 rounded-md'>Services</NavigationMenuTrigger>
                                         <NavigationMenuContent>
-                                            <NavigationMenuLink href='/digitalmarketing' className=''>Digital Marketing</NavigationMenuLink>
-                                            <NavigationMenuLink href='/leadgeneration' >Lead Generation</NavigationMenuLink>
-                                            <NavigationMenuLink href='/socialmediamarketing' >Social Media Marketing</NavigationMenuLink>
-                                            <NavigationMenuLink href='/webdevelopment' >Web Development</NavigationMenuLink>
-                                            <NavigationMenuLink href='/virtualassistant' >Virtual Assistant</NavigationMenuLink>
+                                            <NavigationMenuLink href='/digitalmarketing' className='bg-amber-400 hover:bg-amber-300 rounded-md'>Digital Marketing</NavigationMenuLink>
+                                            <NavigationMenuLink href='/leadgeneration' className='bg-amber-400 hover:bg-amber-300 rounded-md'>Lead Generation</NavigationMenuLink>
+                                            <NavigationMenuLink href='/socialmediamarketing' className='bg-amber-400 hover:bg-amber-300 rounded-md'>Social Media Marketing</NavigationMenuLink>
+                                            <NavigationMenuLink href='/webdevelopment' className='bg-amber-400 hover:bg-amber-300 rounded-md'>Web Development</NavigationMenuLink>
+                                            <NavigationMenuLink href='/virtualassistant' className='bg-amber-400 hover:bg-amber-300 rounded-md'>Virtual Assistant</NavigationMenuLink>
                                         </NavigationMenuContent>
                                     </NavigationMenuItem>
                                 </NavigationMenuList>
                             </NavigationMenu>
                         </li>
+                        
                         <li>
                             <NavigationMenu >
                                 <NavigationMenuList >
                                     <NavigationMenuItem>
-                                        <NavigationMenuLink href='/aboutus' className='bg-amber-500 rounded-md text-[16px] font-semibold hover:bg-amber-400'>About Us</NavigationMenuLink>
+                                        <NavigationMenuLink href='/aboutus' className='bg-amber-500 rounded-md hover:bg-amber-400'>About Us</NavigationMenuLink>
                                     </NavigationMenuItem>
                                 </NavigationMenuList>
                             </NavigationMenu>
@@ -59,7 +60,7 @@ const Navbar = () => {
                             <NavigationMenu >
                                 <NavigationMenuList >
                                     <NavigationMenuItem>
-                                        <NavigationMenuLink href='/portfolio' className='bg-amber-500 rounded-md text-[16px] font-semibold hover:bg-amber-400'>Portfolio</NavigationMenuLink>
+                                        <NavigationMenuLink href='/portfolio' className='bg-amber-500 rounded-md hover:bg-amber-400'>Portfolio</NavigationMenuLink>
                                     </NavigationMenuItem>
                                 </NavigationMenuList>
                             </NavigationMenu>
@@ -68,7 +69,7 @@ const Navbar = () => {
                             <NavigationMenu >
                                 <NavigationMenuList >
                                     <NavigationMenuItem>
-                                        <NavigationMenuLink href='/contactus' className='bg-amber-500 rounded-md text-[16px] font-semibold hover:bg-amber-400'>Contact Us</NavigationMenuLink>
+                                        <NavigationMenuLink href='/contactus' className='bg-amber-500 rounded-md hover:bg-amber-400'>Contact Us</NavigationMenuLink>
                                     </NavigationMenuItem>
                                 </NavigationMenuList>
                             </NavigationMenu>
